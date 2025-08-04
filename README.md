@@ -2,18 +2,6 @@
 
 A simple, responsive portfolio website built with HTML and CSS. This project showcases a clean and modern design with social media integration.
 
-## Project Structure
-
-```
-├── index.html        
-├── style.css         
-├── favicon.ico      
-└── images/          
-    ├── facebook.png   
-    ├── instagram.png 
-    |__ linkedin.png   
- 
-```
 
 ## Features
 
